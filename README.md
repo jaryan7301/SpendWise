@@ -187,3 +187,14 @@ Do not claim Code0 usage for tasks that were not performed using the extension.
 Aryan Jaiswal
 
 B.Tech – Computer Science and Engineering (Artificial Intelligence and Machine Learning)
+
+## Application Screenshots
+
+### 1. Dashboard
+![SpendWise Dashboard](screenshots/dashboard.png)
+
+### 2. Recent Transactions
+![Recent Transactions](screenshots/transactions.png)
+
+### 3. Add Expense
+![Add Expense](screenshots/add-expense.png)
