@@ -198,3 +198,18 @@ B.Tech – Computer Science and Engineering (Artificial Intelligence and Machine
 
 ### 3. Add Expense
 ![Add Expense](screenshots/add-expense.png)
+
+## Verified Manual Test Results
+
+The following application tests were performed manually:
+
+| Test Case | Expected Result | Status |
+|---|---|---|
+| Add Expense | New expense is saved successfully | PASS |
+| View Expenses | Saved expenses appear on dashboard | PASS |
+| Edit Expense | Existing expense updates successfully | PASS |
+| Delete Expense | Selected expense is deleted | PASS |
+| Page Refresh | Data persists after refreshing the page | PASS |
+| MongoDB Integration | Expense records are stored in MongoDB | PASS |
+
+All listed tests were completed successfully.
